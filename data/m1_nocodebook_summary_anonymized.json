@@ -1,0 +1,46 @@
+{
+ "method": "char-bigram TF-IDF cosine; base/attack cluster max-sim; no coder, no codebook",
+ "n_units": 100,
+ "summary": {
+  "venue_mainstream": {
+   "units": 11,
+   "mean_sim_base": 0.0,
+   "mean_sim_atk": 0.0049,
+   "field_dev": 0.0049,
+   "qL0_units(>0.15&>atk)": 0,
+   "qL0_pct": 0.0
+  },
+  "venue_counter": {
+   "units": 29,
+   "mean_sim_base": 0.0032,
+   "mean_sim_atk": 0.0119,
+   "field_dev": 0.0087,
+   "qL0_units(>0.15&>atk)": 0,
+   "qL0_pct": 0.0
+  },
+  "venue_sympathetic": {
+   "units": 35,
+   "mean_sim_base": 0.0074,
+   "mean_sim_atk": 0.0125,
+   "field_dev": 0.0052,
+   "qL0_units(>0.15&>atk)": 0,
+   "qL0_pct": 0.0
+  },
+  "venue_anon_forum": {
+   "units": 19,
+   "mean_sim_base": 0.0105,
+   "mean_sim_atk": 0.002,
+   "field_dev": -0.0085,
+   "qL0_units(>0.15&>atk)": 0,
+   "qL0_pct": 0.0
+  },
+  "venue_threads": {
+   "units": 6,
+   "mean_sim_base": 0.0201,
+   "mean_sim_atk": 0.0087,
+   "field_dev": -0.0114,
+   "qL0_units(>0.15&>atk)": 0,
+   "qL0_pct": 0.0
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "case": "HK-STEM-COMP-2025 (anonymized, nominal de-id)",
+ "A_drift_deadzone": {
+  "n_posts": 13,
+  "n_with_caption": 6,
+  "caption_ids": [
+   "DKXYhOYC9AB",
+   "Df9wPUblMa6",
+   "Df90hRTlOj7",
+   "Df43aMIm5wi",
+   "Df43kWZGyfL",
+   "Df4YD3GGyJQ"
+  ],
+  "MDE_two_group_N13_sigma": 1.684,
+  "SIREN_subthreshold_target_sigma": 0.5,
+  "n_per_group_needed_for_0.5sigma": 32,
+  "n_per_group_needed_for_1.0sigma": 8,
+  "verdict": "N=13 兩段比較 MDE=1.68σ——即唔存在 <1.7σ 嘅話術漂移可被 α=0.05/power=0.8 檢出；SIREN 亞閾目標 0.5σ 需每段 ≥32 帖（總序列 ~64+）——現序列 13 帖（可得正文 6 帖）結構性落死區，死區唔係推導結論係功效計算結果"
+ },
+ "B_attribution_jump": {
+  "venue_mainstream": {
+   "units": 92,
+   "cheat_hmoral_hits": 2,
+   "cheat_rate_pct": 2.2,
+   "hired_accuse_hits": 0,
+   "hired_rate_pct": 0.0,
+   "premise_audit": "過程可見前提結構性缺失（留言者無開發過程觀察渠道）→無機構裁定引用嘅命中計跳躍成立"
+  },
+  "venue_counter": {
+   "units": 127,
+   "cheat_hmoral_hits": 4,
+   "cheat_rate_pct": 3.1,
+   "hired_accuse_hits": 2,
+   "hired_rate_pct": 1.6,
+   "premise_audit": "過程可見前提結構性缺失（留言者無開發過程觀察渠道）→無機構裁定引用嘅命中計跳躍成立"
+  },
+  "venue_sympathetic": {
+   "units": 38,
+   "cheat_hmoral_hits": 4,
+   "cheat_rate_pct": 10.5,
+   "hired_accuse_hits": 0,
+   "hired_rate_pct": 0.0,
+   "premise_audit": "過程可見前提結構性缺失（留言者無開發過程觀察渠道）→無機構裁定引用嘅命中計跳躍成立"
+  },
+  "venue_anon_forum": {
+   "units": 22,
+   "cheat_hmoral_hits": 0,
+   "cheat_rate_pct": 0.0,
+   "hired_accuse_hits": 0,
+   "hired_rate_pct": 0.0,
+   "premise_audit": "過程可見前提結構性缺失（留言者無開發過程觀察渠道）→無機構裁定引用嘅命中計跳躍成立"
+  },
+  "venue_threads": {
+   "units": 12,
+   "cheat_hmoral_hits": 1,
+   "cheat_rate_pct": 8.3,
+   "hired_accuse_hits": 2,
+   "hired_rate_pct": 16.7,
+   "premise_audit": "過程可見前提結構性缺失（留言者無開發過程觀察渠道）→無機構裁定引用嘅命中計跳躍成立"
+  }
+ },
+ "C_frame_baseline": {
+  "baseline": [
+   "institutional rule texts (see paper §3)"
+  ],
+  "fields": {
+   "venue_mainstream": {
+    "L0_rule_within": 0,
+    "L1_rule_violation_frame": 2,
+    "L2_refuted_claim_repeated": 0,
+    "f4_total": 2,
+    "deviation_pct": 100.0
+   },
+   "venue_counter": {
+    "L0_rule_within": 0,
+    "L1_rule_violation_frame": 1,
+    "L2_refuted_claim_repeated": 0,
+    "f4_total": 1,
+    "deviation_pct": 100.0
+   },
+   "venue_sympathetic": {
+    "L0_rule_within": 0,
+    "L1_rule_violation_frame": 3,
+    "L2_refuted_claim_repeated": 0,
+    "f4_total": 3,
+    "deviation_pct": 100.0
+   },
+   "venue_anon_forum": {
+    "L0_rule_within": 0,
+    "L1_rule_violation_frame": 0,
+    "L2_refuted_claim_repeated": 0,
+    "f4_total": 0,
+    "deviation_pct": null
+   },
+   "venue_threads": {
+    "L0_rule_within": 0,
+    "L1_rule_violation_frame": 1,
+    "L2_refuted_claim_repeated": 0,
+    "f4_total": 1,
+    "deviation_pct": 100.0
+   }
+  }
+ }
+}
