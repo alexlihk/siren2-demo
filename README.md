@@ -1,7 +1,7 @@
 # SIREN 2.0 — Field-Level Manipulation Detection (Demo)
 
 Research code and anonymized aggregate metrics from a real-case deployment by the
-**3token.org** research team. Companion to the paper draft *Actorless Cascades:
+**Greater Bay Area AI Safety & Development Standing Committee (3token.org)**. Companion to the paper draft *Actorless Cascades:
 Detecting Narrative Manipulation in Public Opinion Fields Without Attributable Sources*.
 
 ## What SIREN 2.0 does
@@ -29,4 +29,4 @@ no personally identifying details in this repository. Thresholds are PROVISIONAL
 until held-out calibration (see paper §5). "Absence of discovery != absence of occurrence."
 
 ## License / contact
-MIT. Methodology discussion welcome — 3token.org research team.
+MIT. Methodology discussion welcome — Greater Bay Area AI Safety & Development Standing Committee (3token.org).
